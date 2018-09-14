@@ -66,5 +66,30 @@ We get the following encrypted data,
 	`"content": "L0C7QTRS+DShuAQ+owHI9g== fwUa0PyoTeDl/AUidFlWcg== jKduOo6HLWyaohywGqnK2g== 1ZHsI7OCsPX9bqfkdXOQ7A=="`
 `}`
 
-Once you index this 
+Index them like this,
 
+![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Solr_Indexing.png)
+
+Now do a search for *
+
+![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Solr_Search_All.png)
+
+Now let's do a search for "sample" (ofcourse, without double quotes). But before we send the search text to Solr, we need to encrypt the data and send it. And when we encrypt the search term we get below (ofcourse, without double quotes),
+
+"TQBuDsJpDAb0eYEBpeS0SA=="
+
+Note: Need to make sure we use the same encryption/decryption logic
+
+When we do a search for "sample" we are suppose retrieve record 1 and nothing else. Let's see,
+
+![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Search1.png)
+
+When we do a search for "data" we are suppose retrieve record 1, 2 & 3. Let's see,
+
+![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Search2.png)
+
+When we do a search for "ecrypt OR protected" we are suppose retrieve record 2 & 3. This is a boolean search. Let's see,
+
+![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Search3.png)
+
+Bingo!
