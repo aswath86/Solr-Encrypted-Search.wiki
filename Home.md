@@ -28,7 +28,7 @@ But before we index let's do the schema like this,
       `</analyzer>`
     `</fieldType>`
 
-For the sake of simplicity let's use the encryption logic from this page, https://howtodoinjava.com/security/java-aes-encryption-example/
+For the sake of simplicity let's use the encryption logic from this page, [https://howtodoinjava.com/security/java-aes-encryption-example/](https://howtodoinjava.com/security/java-aes-encryption-example/)
 Credits to @Lokesh Gupta 
 
 The code used is below,
@@ -96,7 +96,8 @@ Bingo!
 
 However, ideally the encryption and decryption logic has to be in-built with search. It's quite easy to build a custom filter in Solr and Elasticsearch and to deploy & use them. Please refer below article,
 
-[Solr Custom Filter](https://dzone.com/articles/build-a-custom-solr-filter-to-handle-unit-conversions)
+[https://dzone.com/articles/build-a-custom-solr-filter-to-handle-unit-conversions](https://dzone.com/articles/build-a-custom-solr-filter-to-handle-unit-conversions)
+Credits to @Sumeet Sharma
 
 Something like this,
 
