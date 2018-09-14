@@ -93,3 +93,20 @@ When we do a search for "ecrypt OR protected" we are suppose retrieve record 2 &
 ![](https://github.com/Aswath86/Solr-Encrypted-Search/blob/master/Search3.png)
 
 Bingo!
+
+However, ideally the encryption and decryption logic has to be in-built with search. It's quite easy to build a custom filter in Solr and Elasticsearch and to deploy & use them. Please refer below article,
+
+[Solr Custom Filter](https://dzone.com/articles/build-a-custom-solr-filter-to-handle-unit-conversions)
+
+Something like this,
+
+`   <fieldType name="text_general_encrypt" class="solr.TextField" positionIncrementGap="100">`
+      `<analyzer type="index">`
+        `<tokenizer class="solr.KeywordTokenizerFactory"/>`
+		`<filter class="com.solr.custom.filter.test.CustomEncryptionTokenFilterFactoryIndexer" />`
+      `</analyzer>`
+      `<analyzer type="query">`
+        `<tokenizer class="solr.KeywordTokenizerFactory"/>`
+		`<filter class="com.solr.custom.filter.test.CustomEncryptionTokenFilterFactoryQuery" />`
+      `</analyzer>`
+    `</fieldType>`
