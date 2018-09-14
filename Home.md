@@ -76,6 +76,8 @@ Now do a search for *
 
 Now let's do a search for "sample" (ofcourse, without double quotes). But before we send the search text to Solr, we need to encrypt the data and send it. And when we encrypt the search term we get below (ofcourse, without double quotes),
 
+Note: The front-end search application has to encrypt the search term before it is passed to the search engine as a query. 
+
 "TQBuDsJpDAb0eYEBpeS0SA=="
 
 Note: Need to make sure we use the same encryption/decryption logic
