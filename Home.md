@@ -50,3 +50,21 @@ The code used is below,
 		System.out.println(finalEncryptedString);
 
 	}
+
+Note: Let's focus on the problem statement at hand and not on the code or the coding standard or the encryption algorithm. The encryption algorithm can be changed/could be done better.
+
+We get the following encrypted data,
+
+`{`
+	`"id": 1,`
+	`"content": "L0C7QTRS+DShuAQ+owHI9g== jKduOo6HLWyaohywGqnK2g== dO4qW/9cX22gM67c/NTzrg== TQBuDsJpDAb0eYEBpeS0SA== 978GMKHzXap4iPJujJ7bow== 850+JgxY8iLZYYTSI08+Jg== b2eO+gpXAgbYHVtFpj4Npw== fwUa0PyoTeDl/AUidFlWcg=="`
+`}, {`
+	`"id": 2,`
+	`"content": "R+DEERdCKW+MIK8hV1TWIw== 8uRZC9TIgqtJLl49Mgwh1Q== /Nm2r/jIFssyPn2VH5KAZg== n4dfNBCl9g6zsWoDjFIu4w== hwrfYyRqhHolpHD0hL1Xcw== EwN5LpsX27ie4upqX7BAiA== fwUa0PyoTeDl/AUidFlWcg== hei8EywBg7V31OFOjWjPnA== hl/fvllCTr/sTv/gK1Vm6w=="`
+`}, {`
+	`"id": 3,`
+	`"content": "L0C7QTRS+DShuAQ+owHI9g== fwUa0PyoTeDl/AUidFlWcg== jKduOo6HLWyaohywGqnK2g== 1ZHsI7OCsPX9bqfkdXOQ7A=="`
+`}`
+
+Once you index this 
+
