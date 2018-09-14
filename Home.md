@@ -1,4 +1,4 @@
-Welcome to the Solr-Encrypted-Search wiki!
+# # Welcome to the Solr-Encrypted-Search wiki!
 
 Use Case: How to enable search on a file/data after it is encrypted before it is stored in the search index. And also make the data not-visible in the search 
 
